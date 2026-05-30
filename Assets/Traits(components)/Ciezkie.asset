@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 930f0a0d1393f1f4a95b4f0149a834af, type: 3}
+  m_Name: Ciezkie
+  m_EditorClassIdentifier: 
+  traitName: Ciezke
+  description: 
+  icon: {fileID: 0}
+  requiredUnits:
+  - {fileID: 11400000, guid: 02440e3202cb55440981b7d8c9e4f204, type: 2}
+  - {fileID: 11400000, guid: 7b41a31126e20bf449105ebdc9b11cbd, type: 2}
+  - {fileID: 11400000, guid: a586fd3672405cc4b827b916f22d723c, type: 2}
+  - {fileID: 11400000, guid: 4739bf44044bc4846a6d65daaddbc101, type: 2}
+  thresholds:
+  - unitsRequired: 2
+    bonusDescription: '10% armora '
+    dmgPercent: 0
+    hpPercent: 0
+    armorFlat: 10
+    atkSpdPercent: 0
+    moveSpdPercent: 0
+    onlyTraitUnits: 1
+  - unitsRequired: 3
+    bonusDescription: 10% zycia
+    dmgPercent: 0
+    hpPercent: 10
+    armorFlat: 10
+    atkSpdPercent: 0
+    moveSpdPercent: 0
+    onlyTraitUnits: 1

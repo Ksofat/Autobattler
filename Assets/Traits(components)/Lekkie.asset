@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 930f0a0d1393f1f4a95b4f0149a834af, type: 3}
+  m_Name: Lekkie
+  m_EditorClassIdentifier: 
+  traitName: Lekkie
+  description: 
+  icon: {fileID: 0}
+  requiredUnits:
+  - {fileID: 11400000, guid: 420ce58dcc1cfba49bdbeb199013d801, type: 2}
+  - {fileID: 11400000, guid: 9c77a897618038342a30fb0e048d0c2a, type: 2}
+  thresholds:
+  - unitsRequired: 2
+    bonusDescription: 5% attak speeda i movement
+    dmgPercent: 0
+    hpPercent: 0
+    armorFlat: 0
+    atkSpdPercent: 5
+    moveSpdPercent: 5
+    onlyTraitUnits: 1
